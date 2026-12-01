@@ -44,7 +44,7 @@ One account and one job API for text-to-video, image-to-video, AI image generati
 
 <p align="center"><sub>Every clip was made in Orchestor. Click one to watch it.</sub></p>
 
-**By job:** [AI video generator](https://www.orchestor.io/videos) · [text to video](https://www.orchestor.io/videos?model=seedance-2.5) · [image to video](https://www.orchestor.io/videos) · [AI image generator](https://www.orchestor.io/images) · [text to speech](https://www.orchestor.io/audio) · [voice changer](https://www.orchestor.io/audio) · [video editing with a prompt](https://www.orchestor.io/en/changelog/kling-o1-edit) · [video remix](https://www.orchestor.io/en/changelog/studio-remix) · [lip sync](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) · [product photography](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) · [node-based workflows](https://www.orchestor.io/canvas)
+**By job:** [AI video generator](https://www.orchestor.io/videos) · [text to video](https://www.orchestor.io/videos?model=seedance-2.5) · [image to video](https://www.orchestor.io/videos) · [AI image generator](https://www.orchestor.io/images) · [text to speech](https://www.orchestor.io/audio) · [voice changer](https://www.orchestor.io/audio) · [video editing with a prompt](https://www.orchestor.io/en/changelog/kling-o1-edit) · [video remix](https://www.orchestor.io/en/changelog/studio-remix) · [lip sync](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) · [motion transfer](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-remix) · [AI music generator](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) · [AI dubbing](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) · [video assembly](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-timeline) · [product photography](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) · [node-based workflows](https://www.orchestor.io/canvas)
 
 **By model:** [Seedance 2.5 API](https://www.orchestor.io/en/changelog/seedance-2-5) · [Veo 3.1 API](https://www.orchestor.io/en/changelog/veo-3-1) · [Kling 4.0](https://www.orchestor.io/en/changelog/kling-4-0) · [Kling O1 Video Edit](https://www.orchestor.io/en/changelog/kling-o1-edit) · [MAGI-2](https://www.orchestor.io/en/changelog/magi-2) · [Wan 2.6](https://www.orchestor.io/en/changelog/wan-2-6) · [Hailuo 2.3](https://www.orchestor.io/en/changelog/hailuo-2-3) · [Nano Banana 2.1](https://www.orchestor.io/en/changelog/nano-banana-2-1) · [GPT Image 2](https://www.orchestor.io/en/changelog/gpt-image-2) · [Seedream 5.0 Pro](https://www.orchestor.io/en/changelog/seedream-5-0-pro) · [Recraft V4.1](https://www.orchestor.io/en/changelog/recraft-4-1) · [all API prices](https://platform.orchestor.io/pricing)
 
@@ -66,7 +66,7 @@ One account and one job API for text-to-video, image-to-video, AI image generati
 
 ## Quick start for developers
 
-Using Claude Code, Codex, Cursor or another coding agent? Install the skills once, then ask your agent to make an image or a video.
+Using Claude Code, Codex, Cursor or another coding agent? Install the seven skills once, then ask your agent to make an image or a video.
 
 ### Give your coding agent the skills (recommended)
 
@@ -129,10 +129,13 @@ The response carries `status_url` and `result_url` for the job. [API quickstart 
 
 | Skill | What it does |
 | :--- | :--- |
-| [`orchestor-generate`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-generate) | Text-to-image, image editing, text-to-video and image-to-video. Defaults to GPT Image 2.6 for images and Seedance 2.5 for video |
-| [`orchestor-video-edit`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) | Upscale, remove the background, add captions, reframe, lip sync to new audio, transfer motion or make a talking avatar |
-| [`orchestor-audio`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) | Text to speech, voice changing and transcription |
-| [`orchestor-product-photoshoot`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) | Product photography from a product photo |
+| [`orchestor-generate`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-generate) | Text-to-image, image editing, text-to-video and image-to-video, including first and last frames |
+| [`orchestor-product-photoshoot`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) | Product photography: packshots and lifestyle images from a product photo |
+| [`orchestor-video-edit`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) | Trim, upscale, reframe, caption, remove the background, lip sync or make a portrait speak |
+| [`orchestor-audio`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) | Text to speech, voice changing, transcription, music generation and dubbing |
+| [`orchestor-remix`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-remix) | Video remix: import a reference video and transfer its motion to a new subject |
+| [`orchestor-timeline`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-timeline) | Assemble clips, narration and music into one video, edit audio and compose picture-in-picture |
+| [`orchestor-setup`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-setup) | Install or update the skills, sign in, choose a workspace and connect MCP |
 
 ## Open source: AI video generation CLI, agent skills and Claude Code plugin
 
