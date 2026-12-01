@@ -12,7 +12,7 @@
 
 **AI image, video and audio generation for apps, terminals and agents.**
 
-One account and one job API for current image, video and speech models — from the web app, the REST API, the CLI, MCP or agent skills.
+One account and one job API for text-to-video, image-to-video, AI image generation and text-to-speech — Seedance, Veo, Kling, MAGI-2, GPT Image 2, Nano Banana and more — from the web app, the REST API, the CLI, an MCP server or agent skills.
 
 <br>
 
@@ -27,7 +27,7 @@ One account and one job API for current image, video and speech models — from 
 
 ---
 
-## Made with Orchestor
+## Made with Orchestor: AI video and image generation examples
 
 <table>
 <tr>
@@ -39,14 +39,14 @@ One account and one job API for current image, video and speech models — from 
 
 <p align="center"><sub>Click a clip to watch it. New models land in the <a href="https://www.orchestor.io/en/changelog">changelog</a>.</sub></p>
 
-## Why Orchestor?
+## Why Orchestor? One API for AI video, image and speech models
 
 - **One API for many models.** Image, video and speech models behind the same auth, the same async job and the same result URL.
 - **Every surface runs the same job.** Start in the web app, script it with the REST API or `orc`, or hand it to your coding agent through MCP and skills.
 - **Built for agents.** A hosted MCP server, installable agent skills, `llms.txt` and an OpenAPI spec, so Claude Code, Codex and Cursor can generate media without glue code.
 - **Pay with credits.** One monthly credit balance across models. See [pricing](https://www.orchestor.io/pricing).
 
-## Ways to use it
+## Ways to use it: web app, REST API, CLI, MCP server and agent skills
 
 | | Best for | Start |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ One account and one job API for current image, video and speech models — from 
 | **MCP server** | Claude Code, Codex, Cursor, ChatGPT and other MCP clients | `https://mcp.orchestor.io/mcp` |
 | **Agent skills** | Teaching your coding agent how to generate and edit media | `npx skills add orchestor-inc/skills` |
 
-## Quick start
+## Quick start: generate AI video and images from your agent, API or CLI
 
 ### Give your coding agent one prompt
 
@@ -94,7 +94,7 @@ orc auth login
 orc creative image generate --model gpt-image-2 --prompt "A red cube on a white background" --wait
 ```
 
-## Open source
+## Open source: AI video generation CLI, agent skills and Claude Code plugin
 
 | Repository | What it is |
 | :--- | :--- |
