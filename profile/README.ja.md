@@ -106,12 +106,12 @@ Codex、Cursor、OpenCode などの設定は、[エージェントの設定](htt
 
 ```bash
 curl -fsSL https://orchestor.io/install | sh
-orc auth login
-orc creative image generate --model gpt-image-2 --prompt "白い背景に置かれた赤い立方体" --wait
-orc creative video generate --model seedance-2.5 --prompt "夜明けの海岸沿いをゆっくり進む" --wait
+orc init
+orc image generate --model gpt-image-2 --prompt "白い背景に置かれた赤い立方体" --wait
+orc video generate --model seedance-2.5 --prompt "夜明けの海岸沿いをゆっくり進む" --wait
 ```
 
-スクリプトや CI では、`orc auth login` の代わりに `ORCHESTOR_API_KEY` を設定します。[CLI ドキュメント →](https://www.orchestor.io/docs/cli)
+`orc init` で、サインイン、ワークスペースの選択、エージェントスキルと MCP サーバーの導入まで行えます。スクリプトや CI では、`ORCHESTOR_API_KEY` を設定して `orc init --workspace <id> --non-interactive` を実行します。[CLI ドキュメント →](https://www.orchestor.io/docs/cli)
 
 ### REST API を呼び出す
 
