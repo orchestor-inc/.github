@@ -12,7 +12,7 @@
 
 **AI で画像・動画・音声を生成。アプリからも、ターミナルからも、AI エージェントからも。**
 
-最新の画像・動画・音声モデルを、1 つのアカウントと 1 つのジョブ API で使えます。Web アプリ、REST API、CLI、MCP、エージェントスキルのどこからでも同じ生成を実行できます。
+テキストから動画、画像から動画、AI 画像生成、テキスト読み上げを、1 つのアカウントと 1 つのジョブ API で使えます。Seedance、Veo、Kling、MAGI-2、GPT Image 2、Nano Banana などのモデルに対応しています。Web アプリ、REST API、CLI、MCP、エージェントスキルのどこからでも同じ生成を実行できます。
 
 <br>
 
@@ -27,7 +27,7 @@
 
 ---
 
-## Orchestor で作った作品
+## Orchestor で作った AI 動画・画像の作例
 
 <table>
 <tr>
@@ -39,14 +39,14 @@
 
 <p align="center"><sub>クリックすると動画を再生します。新しいモデルは<a href="https://www.orchestor.io/changelog">変更履歴</a>で案内しています。</sub></p>
 
-## Orchestor の特長
+## Orchestor の特長：AI 動画・画像・音声のモデルを 1 つの API で
 
 - **多くのモデルを 1 つの API で。** 画像・動画・音声のモデルを、同じ認証、同じ非同期ジョブ、同じ結果 URL で扱えます。
 - **どこからでも同じ生成を実行。** Web アプリで始め、REST API や `orc` で自動化し、MCP とスキルで AI エージェントに任せられます。
 - **AI エージェント向けに設計。** ホスト型の MCP サーバー、インストールできるスキル、`llms.txt`、OpenAPI 仕様を公開しています。Claude Code、Codex、Cursor から追加の実装なしで生成できます。
 - **クレジットで支払い。** 毎月のクレジットをモデルをまたいで使えます。詳しくは[料金](https://www.orchestor.io/pricing)をご覧ください。
 
-## 使い方
+## 使い方：Web アプリ、REST API、CLI、MCP サーバー、エージェントスキル
 
 | | 向いている用途 | 始め方 |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@
 | **MCP サーバー** | Claude Code、Codex、Cursor、ChatGPT などの MCP クライアント | `https://mcp.orchestor.io/mcp` |
 | **エージェントスキル** | コーディングエージェントに生成と編集の手順を教える | `npx skills add orchestor-inc/skills` |
 
-## クイックスタート
+## クイックスタート：AI エージェント、API、CLI から動画と画像を生成
 
 ### AI エージェントに 1 つのプロンプトを渡す
 
@@ -94,7 +94,7 @@ orc auth login
 orc creative image generate --model gpt-image-2 --prompt "白い背景に置かれた赤い立方体" --wait
 ```
 
-## オープンソース
+## オープンソース：AI 動画生成の CLI、エージェントスキル、Claude Code プラグイン
 
 | リポジトリ | 内容 |
 | :--- | :--- |
