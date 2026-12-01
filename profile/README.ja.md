@@ -48,43 +48,11 @@
 
 **モデルから探す：** [Seedance 2.5 API](https://www.orchestor.io/changelog/seedance-2-5) · [Veo 3.1 API](https://www.orchestor.io/changelog/veo-3-1) · [Kling 4.0](https://www.orchestor.io/changelog/kling-4-0) · [Kling O1 Video Edit](https://www.orchestor.io/changelog/kling-o1-edit) · [MAGI-2](https://www.orchestor.io/changelog/magi-2) · [Wan 2.6](https://www.orchestor.io/changelog/wan-2-6) · [Hailuo 2.3](https://www.orchestor.io/changelog/hailuo-2-3) · [Nano Banana 2.1](https://www.orchestor.io/changelog/nano-banana-2-1) · [GPT Image 2](https://www.orchestor.io/changelog/gpt-image-2) · [Seedream 5.0 Pro](https://www.orchestor.io/changelog/seedream-5-0-pro) · [Recraft V4.1](https://www.orchestor.io/changelog/recraft-4-1) · [API 料金の一覧](https://platform.orchestor.io/pricing)
 
-## Orchestor の特長：比較した中で最安の Seedance 2.5、多くのモデルを 1 つの API で
+## Orchestor の特長：AI 動画・画像・音声のモデルを 1 つの API で
 
-- **比較した中で、Seedance 2.5 の料金が 480p・720p・1080p のいずれでも最安です。** Sume と同額で、720p では Replicate とも同額です。下のグラフと表は [API 料金ページ](https://platform.orchestor.io/pricing#pricing-comparison)と同じ値です。
 - **多くのモデルを 1 つの API で。** 画像・動画・音声のモデルを、同じ認証、同じ非同期ジョブ、同じ結果 URL で扱えます。
 - **どこからでも同じ生成を実行。** Web アプリで始め、REST API や `orc` で自動化し、MCP サーバーとスキルで AI エージェントに任せられます。
 - **使った分だけのお支払い。** API の利用料は、サブスクなしで、前払いの USD 残高から差し引きます。モデルとオプションに表示された料金で計算し、$0.0001 単位で切り上げます。失敗またはキャンセルされたリクエストは全額返金します。
-
-## Orchestor と Higgsfield、fal、Replicate、Sume の比較：Seedance 2.5 の 1 秒あたり料金
-
-<p align="center">
-  <a href="https://platform.orchestor.io/pricing#pricing-comparison">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-dark.svg">
-      <img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-light.svg" width="720" alt="Seedance 2.5 の 720p の 1 秒あたり料金：Orchestor $0.23、Sume $0.23、Replicate $0.23、Higgsfield $0.26、OpenArt $0.30、Dreamina $0.35、Magnific $0.40、fal $0.47、FLORA $0.50">
-    </picture>
-  </a>
-</p>
-
-Seedance 2.5 で動画を 1 秒作るときの料金（USD）です。低いほど安くなります。
-
-| 解像度 | Orchestor | Sume | Replicate | Higgsfield | OpenArt | Dreamina | Magnific | fal | FLORA | Pollo AI |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 480p | **$0.10** | $0.10 | — | $0.12 | — | — | — | $0.22 | — | $0.22 |
-| 720p | **$0.23** | $0.23 | $0.23 | $0.26 | $0.30 | $0.35 | $0.40 | $0.47 | $0.50 | — |
-| 1080p | **$0.57** | $0.57 | — | $0.65 | — | — | $0.72 | $1.16 | $1.08 | — |
-
-<sub>2026-11-27 時点（料金の確認日は 2026-11-25〜2026-11-27）。出典：<a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>。API は公開定価です。アプリの月額プランは、月額料金 ÷ 月間クレジット × 1 本の消費クレジット ÷ 秒数で換算しました。円建ての単価は、ECB の 2026-11-24 の参考レート（1 USD = 159.07 円）で USD に換算しました。「—」は、その解像度の料金がグラフにないことを示します。他社の料金は変わることがあるため、判断の前に各社のページをご確認ください。</sub>
-
-**同じモデル・オプションの API 定価：**
-
-| Seedance 2.5 | fal | Higgsfield | Orchestor |
-| :--- | ---: | ---: | ---: |
-| 1080p | $1.1640 / 秒 | $0.6518 / 秒 | **$0.5686 / 秒**（fal 比 −51%） |
-| 720p | $0.4730 / 秒 | $0.2647 / 秒 | **$0.2311 / 秒**（fal 比 −51%） |
-| 480p | $0.2205 / 秒 | $0.1177 / 秒 | **$0.1028 / 秒**（fal 比 −53%） |
-
-<sub>2026-11-26 に fal と Higgsfield の公開料金ページで確認した値です。出典：<a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>（ほかのモデルの料金も掲載しています）。</sub>
 
 ## 使い方：Web アプリ、REST API、CLI、MCP サーバー、エージェントスキル
 
