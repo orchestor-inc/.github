@@ -50,9 +50,31 @@
 
 ## Orchestor の特長：AI 動画・画像・音声のモデルを 1 つの API で
 
+- **Seedance 2.5 の API 料金が、480p・720p・1080p のいずれでも最安です**（比べた開発者向け API プラットフォームの中で、2026-12-01 時点、[出典](https://platform.orchestor.io/pricing#pricing-comparison)）。1 秒あたり $0.10260、$0.23110、$0.56860 です。
 - **多くのモデルを 1 つの API で。** 画像・動画・音声のモデルを、同じ認証、同じ非同期ジョブ、同じ結果 URL で扱えます。
 - **どこからでも同じ生成を実行。** Web アプリで始め、REST API や `orc` で自動化し、MCP サーバーとスキルで AI エージェントに任せられます。
 - **使った分だけのお支払い。** API の利用料は、サブスクなしで、前払いの USD 残高から差し引きます。モデルとオプションに表示された料金で計算し、$0.0001 単位で切り上げます。失敗またはキャンセルされたリクエストは全額返金します。
+
+## Seedance 2.5 の API 料金：Orchestor と Higgsfield、fal、Replicate、Runway、Krea などの比較
+
+<p align="center">
+  <a href="https://platform.orchestor.io/pricing#pricing-comparison">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-dark.svg">
+      <img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-light.svg" width="720" alt="Seedance 2.5 の 720p の API 料金（1 秒あたり）： Orchestor $0.23110, Krea API $0.23112, Replicate $0.23120, Runware $0.23305, Higgsfield Open API $0.26470, Runway API $0.30000, WaveSpeedAI $0.36000, fal $0.47300">
+    </picture>
+  </a>
+</p>
+
+Seedance 2.5 で、音声付きの動画をテキストから 1 秒作るときの料金（USD）です。各社が公開している開発者向け API の定価で比べています。低いほど安くなります。
+
+| 解像度 | Orchestor | Krea API | Replicate | Runware | Higgsfield Open API | Runway API | WaveSpeedAI | fal |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 480p | **$0.10260** | $0.10269 | $0.10280 | $0.10366 | $0.11770 | $0.20000 | $0.18000 | $0.22050 |
+| 720p | **$0.23110** | $0.23112 | $0.23120 | $0.23305 | $0.26470 | $0.30000 | $0.36000 | $0.47300 |
+| 1080p | **$0.56860** | $0.56862 | — | $0.61354 | $0.65180 | $0.68000 | $0.90000 | $1.16400 |
+
+<sub>2026-12-01 時点。出典：<a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>（各社の料金ページへのリンクを掲載）。参照素材は使っていません。「—」は、その解像度の料金を公開していないことを示します。他社の料金は変わることがあるため、判断の前に各社のページをご確認ください。</sub>
 
 ## 使い方：Web アプリ、REST API、CLI、MCP サーバー、エージェントスキル
 
