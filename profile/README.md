@@ -50,7 +50,7 @@ One account and one job API for text-to-video, image-to-video, AI image generati
 
 ## Why Orchestor? One API for AI video, image and speech models
 
-- **The lowest Seedance 2.5 API price at 480p, 720p and 1080p** among the developer API platforms we compared, as of 2026-12-01 ([source](https://platform.orchestor.io/pricing#pricing-comparison)): $0.10260, $0.23110 and $0.56860 per second.
+- **The lowest Seedance 2.5 API price at 480p, 720p and 1080p** among the developer API platforms we compared, as of 2026-12-01 ([source](https://platform.orchestor.io/pricing#pricing-comparison)): $0.1026, $0.23110 and $0.56860 per second.
 - **One API for many models.** Image, video and speech models use the same auth, the same async job and the same result URL.
 - **Every surface runs the same job.** Start in the web app, script it with the REST API or `orc`, or hand it to your coding agent through the MCP server and agent skills.
 - **Pay as you go.** API usage is billed from a prepaid USD balance, with no subscription. The price shown for a model and option is the price charged, rounded up to $0.0001. Failed or cancelled requests are refunded in full.
@@ -70,11 +70,11 @@ Seedance 2.5 text-to-video with audio, price per second of video in USD, from ea
 
 | Resolution | Orchestor | Krea API | Replicate | Runware | Higgsfield Open API | Runway API | WaveSpeedAI | fal |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 480p | **$0.10260** | $0.10269 | $0.10280 | $0.10366 | $0.11770 | $0.20000 | $0.18000 | $0.22050 |
+| 480p | **$0.1026** | $0.1027 | $0.1028 | $0.1037 | $0.1177 | $0.2000 | $0.1800 | $0.2205 |
 | 720p | **$0.23110** | $0.23112 | $0.23120 | $0.23305 | $0.26470 | $0.30000 | $0.36000 | $0.47300 |
 | 1080p | **$0.56860** | $0.56862 | — | $0.61354 | $0.65180 | $0.68000 | $0.90000 | $1.16400 |
 
-<sub>As of 2026-12-01. Source: <a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>, which links each provider's price page. No reference media. — means the provider lists no price for that resolution. Other providers' prices can change; check their pages before you decide.</sub>
+<sub>As of 2026-12-01. Source: <a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>, which links each provider's price page. No reference media. Prices use four decimals, or five where two providers would otherwise look the same. — means the provider lists no price for that resolution. Other providers' prices can change; check their pages before you decide.</sub>
 
 ## Ways to use it: web app, REST API, CLI, MCP server and agent skills
 
