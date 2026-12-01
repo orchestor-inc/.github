@@ -106,12 +106,12 @@ See [agent setup](https://www.orchestor.io/docs/en/agent-setup) for Codex, Curso
 
 ```bash
 curl -fsSL https://orchestor.io/install | sh
-orc auth login
-orc creative image generate --model gpt-image-2 --prompt "A red cube on a white background" --wait
-orc creative video generate --model seedance-2.5 --prompt "Slowly moving along a coast at dawn" --wait
+orc init
+orc image generate --model gpt-image-2 --prompt "A red cube on a white background" --wait
+orc video generate --model seedance-2.5 --prompt "Slowly moving along a coast at dawn" --wait
 ```
 
-For scripts and CI, set `ORCHESTOR_API_KEY` instead of running `orc auth login`. [CLI docs →](https://www.orchestor.io/docs/en/cli)
+`orc init` signs you in, picks a workspace and can install the agent skills and MCP server. For scripts and CI, set `ORCHESTOR_API_KEY` and run `orc init --workspace <id> --non-interactive`. [CLI docs →](https://www.orchestor.io/docs/en/cli)
 
 ### Call the REST API
 
