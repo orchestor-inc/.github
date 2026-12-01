@@ -44,7 +44,7 @@
 
 <p align="center"><sub>どの作例も Orchestor で作りました。クリックすると再生します。</sub></p>
 
-**用途から探す：** [AI 動画生成](https://www.orchestor.io/videos) · [テキストから動画](https://www.orchestor.io/videos?model=seedance-2.5) · [画像から動画](https://www.orchestor.io/videos) · [AI 画像生成](https://www.orchestor.io/images) · [テキスト読み上げ](https://www.orchestor.io/audio) · [ボイスチェンジ](https://www.orchestor.io/audio) · [文章で動画を編集](https://www.orchestor.io/changelog/kling-o1-edit) · [動画のリミックス](https://www.orchestor.io/changelog/studio-remix) · [リップシンク](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) · [商品撮影](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) · [ノードで組む制作フロー](https://www.orchestor.io/canvas)
+**用途から探す：** [AI 動画生成](https://www.orchestor.io/videos) · [テキストから動画](https://www.orchestor.io/videos?model=seedance-2.5) · [画像から動画](https://www.orchestor.io/videos) · [AI 画像生成](https://www.orchestor.io/images) · [テキスト読み上げ](https://www.orchestor.io/audio) · [ボイスチェンジ](https://www.orchestor.io/audio) · [文章で動画を編集](https://www.orchestor.io/changelog/kling-o1-edit) · [動画のリミックス](https://www.orchestor.io/changelog/studio-remix) · [リップシンク](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) · [動きの転写](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-remix) · [AI 音楽生成](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) · [AI 吹き替え](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) · [動画の組み立て](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-timeline) · [商品撮影](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) · [ノードで組む制作フロー](https://www.orchestor.io/canvas)
 
 **モデルから探す：** [Seedance 2.5 API](https://www.orchestor.io/changelog/seedance-2-5) · [Veo 3.1 API](https://www.orchestor.io/changelog/veo-3-1) · [Kling 4.0](https://www.orchestor.io/changelog/kling-4-0) · [Kling O1 Video Edit](https://www.orchestor.io/changelog/kling-o1-edit) · [MAGI-2](https://www.orchestor.io/changelog/magi-2) · [Wan 2.6](https://www.orchestor.io/changelog/wan-2-6) · [Hailuo 2.3](https://www.orchestor.io/changelog/hailuo-2-3) · [Nano Banana 2.1](https://www.orchestor.io/changelog/nano-banana-2-1) · [GPT Image 2](https://www.orchestor.io/changelog/gpt-image-2) · [Seedream 5.0 Pro](https://www.orchestor.io/changelog/seedream-5-0-pro) · [Recraft V4.1](https://www.orchestor.io/changelog/recraft-4-1) · [API 料金の一覧](https://platform.orchestor.io/pricing)
 
@@ -129,10 +129,13 @@ curl --request POST https://api.orchestor.io/v1/video-router/generate \
 
 | スキル | できること |
 | :--- | :--- |
-| [`orchestor-generate`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-generate) | テキストや画像からの画像生成と画像編集、テキストや画像からの動画生成。既定のモデルは、画像が GPT Image 2.6、動画が Seedance 2.5 |
-| [`orchestor-video-edit`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) | アップスケール、背景の削除、字幕、リフレーム、新しい音声へのリップシンク、動きの転写、写真から話すアバター |
-| [`orchestor-audio`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) | テキスト読み上げ、ボイスチェンジ、文字起こし |
-| [`orchestor-product-photoshoot`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) | 商品写真から商品撮影の画像を作る |
+| [`orchestor-generate`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-generate) | テキストや画像からの画像生成と画像編集、テキストや画像からの動画生成（開始と終了のフレーム指定を含む） |
+| [`orchestor-product-photoshoot`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-product-photoshoot) | 商品写真から、パックショットやライフスタイルの商品画像を作る |
+| [`orchestor-video-edit`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-video-edit) | トリミング、アップスケール、リフレーム、字幕、背景の削除、リップシンク、写真を話させる |
+| [`orchestor-audio`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-audio) | テキスト読み上げ、ボイスチェンジ、文字起こし、音楽生成、吹き替え |
+| [`orchestor-remix`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-remix) | 動画のリミックス。参照動画を取り込み、その動きを別の被写体に転写する |
+| [`orchestor-timeline`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-timeline) | クリップ、ナレーション、音楽を 1 本の動画に組み立てる。音声の編集やピクチャーインピクチャーにも対応 |
+| [`orchestor-setup`](https://github.com/orchestor-inc/skills/tree/main/skills/orchestor-setup) | スキルの導入と更新、サインイン、ワークスペースの選択、MCP の接続 |
 
 ## オープンソース：AI 動画生成の CLI、エージェントスキル、Claude Code プラグイン
 
