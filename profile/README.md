@@ -48,43 +48,11 @@ One account and one job API for text-to-video, image-to-video, AI image generati
 
 **By model:** [Seedance 2.5 API](https://www.orchestor.io/en/changelog/seedance-2-5) · [Veo 3.1 API](https://www.orchestor.io/en/changelog/veo-3-1) · [Kling 4.0](https://www.orchestor.io/en/changelog/kling-4-0) · [Kling O1 Video Edit](https://www.orchestor.io/en/changelog/kling-o1-edit) · [MAGI-2](https://www.orchestor.io/en/changelog/magi-2) · [Wan 2.6](https://www.orchestor.io/en/changelog/wan-2-6) · [Hailuo 2.3](https://www.orchestor.io/en/changelog/hailuo-2-3) · [Nano Banana 2.1](https://www.orchestor.io/en/changelog/nano-banana-2-1) · [GPT Image 2](https://www.orchestor.io/en/changelog/gpt-image-2) · [Seedream 5.0 Pro](https://www.orchestor.io/en/changelog/seedream-5-0-pro) · [Recraft V4.1](https://www.orchestor.io/en/changelog/recraft-4-1) · [all API prices](https://platform.orchestor.io/pricing)
 
-## Why Orchestor? The lowest Seedance 2.5 price in our comparison, one API for many models
+## Why Orchestor? One API for AI video, image and speech models
 
-- **The lowest Seedance 2.5 price in our comparison at 480p, 720p and 1080p,** tied with Sume (and with Replicate at 720p). The chart and tables below come from the [API pricing page](https://platform.orchestor.io/pricing#pricing-comparison).
 - **One API for many models.** Image, video and speech models use the same auth, the same async job and the same result URL.
 - **Every surface runs the same job.** Start in the web app, script it with the REST API or `orc`, or hand it to your coding agent through the MCP server and agent skills.
 - **Pay as you go.** API usage is billed from a prepaid USD balance, with no subscription. The price shown for a model and option is the price charged, rounded up to $0.0001. Failed or cancelled requests are refunded in full.
-
-## Orchestor vs Higgsfield, fal, Replicate and Sume: Seedance 2.5 price per second
-
-<p align="center">
-  <a href="https://platform.orchestor.io/pricing#pricing-comparison">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-dark.svg">
-      <img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5-price-light.svg" width="720" alt="Seedance 2.5 720p price per second of video: Orchestor $0.23, Sume $0.23, Replicate $0.23, Higgsfield $0.26, OpenArt $0.30, Dreamina $0.35, Magnific $0.40, fal $0.47, FLORA $0.50">
-    </picture>
-  </a>
-</p>
-
-Seedance 2.5 price per second of video, in USD. Lower is better.
-
-| Resolution | Orchestor | Sume | Replicate | Higgsfield | OpenArt | Dreamina | Magnific | fal | FLORA | Pollo AI |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 480p | **$0.10** | $0.10 | — | $0.12 | — | — | — | $0.22 | — | $0.22 |
-| 720p | **$0.23** | $0.23 | $0.23 | $0.26 | $0.30 | $0.35 | $0.40 | $0.47 | $0.50 | — |
-| 1080p | **$0.57** | $0.57 | — | $0.65 | — | — | $0.72 | $1.16 | $1.08 | — |
-
-<sub>As of 2026-11-27 (prices checked 2026-11-25 to 2026-11-27). Source: <a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>. API rows use public list prices. App plans are converted as monthly price ÷ monthly credits × credits per video ÷ seconds. Yen prices use the ECB reference rate of 2026-11-24 (1 USD = 159.07 JPY). — means the chart has no price for that provider at that resolution. Other providers' prices can change; check their pages before you decide.</sub>
-
-**API list price, same model and option:**
-
-| Seedance 2.5 | fal | Higgsfield | Orchestor |
-| :--- | ---: | ---: | ---: |
-| 1080p | $1.1640 / s | $0.6518 / s | **$0.5686 / s** (51% below fal) |
-| 720p | $0.4730 / s | $0.2647 / s | **$0.2311 / s** (51% below fal) |
-| 480p | $0.2205 / s | $0.1177 / s | **$0.1028 / s** (53% below fal) |
-
-<sub>As of 2026-11-26, from the public pricing pages of fal and Higgsfield. Source: <a href="https://platform.orchestor.io/pricing#pricing-comparison">platform.orchestor.io/pricing</a>, which also lists prices for more models.</sub>
 
 ## Ways to use it: web app, REST API, CLI, MCP server and agent skills
 
