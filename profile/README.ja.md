@@ -1,66 +1,117 @@
-<p align="center">
-  <a href="https://www.orchestor.io">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-light.svg">
-      <img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-light.svg" alt="Orchestor" width="280">
-    </picture>
-  </a>
-</p>
+<div align="center">
 
-<h3 align="center">AI クリエイティブプラットフォーム</h3>
-<p align="center">画像・動画・音声を、Web アプリ、API、CLI、AI エージェントから生成できます。</p>
+<a href="https://www.orchestor.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-light.svg">
+    <img alt="Orchestor" src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/wordmark-light.svg" width="300">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://www.orchestor.io">Web サイト</a> ·
-  <a href="https://www.orchestor.io/docs">ドキュメント</a> ·
-  <a href="https://www.orchestor.io/docs/mcp">MCP</a> ·
-  <a href="https://www.orchestor.io/docs/cli">CLI</a> ·
-  <a href="https://www.orchestor.io/changelog">変更履歴</a> ·
-  <a href="https://github.com/orchestor-inc/.github/blob/main/profile/README.md">English</a>
-</p>
+<br><br>
+
+**AI で画像・動画・音声を生成。アプリからも、ターミナルからも、AI エージェントからも。**
+
+最新の画像・動画・音声モデルを、1 つのアカウントと 1 つのジョブ API で使えます。Web アプリ、REST API、CLI、MCP、エージェントスキルのどこからでも同じ生成を実行できます。
+
+<br>
+
+[![Website](https://img.shields.io/badge/Website-orchestor.io-111111?style=for-the-badge)](https://www.orchestor.io)
+[![Docs](https://img.shields.io/badge/Docs-orchestor.io%2Fdocs-111111?style=for-the-badge)](https://www.orchestor.io/docs/ja)
+[![API](https://img.shields.io/badge/API-%2Fv1-111111?style=for-the-badge)](https://www.orchestor.io/docs/api-overview)
+[![Changelog](https://img.shields.io/badge/Changelog-new_models-111111?style=for-the-badge)](https://www.orchestor.io/changelog)
+
+[Web サイト](https://www.orchestor.io) · [ドキュメント](https://www.orchestor.io/docs/ja) · [API](https://www.orchestor.io/docs/api-overview) · [CLI](https://www.orchestor.io/docs/cli) · [MCP](https://www.orchestor.io/docs/mcp) · [料金](https://www.orchestor.io/pricing) · [変更履歴](https://www.orchestor.io/changelog) · [English](https://github.com/orchestor-inc/.github/blob/main/profile/README.md)
+
+</div>
 
 ---
 
-Orchestor（オーケスター）は、最新の画像・動画・音声モデルを 1 つのアカウントと 1 つのジョブ API で使えるようにします。
+## Orchestor で作った作品
 
-- **画像** 文章から生成し、参照画像で編集する。
-- **動画** 文章や画像から生成する。編集、アップスケール、リフレーム、背景削除、リップシンク、吹き替え、字幕にも対応。
-- **音声** テキスト読み上げとボイスチェンジ。
-- **Canvas** ノードをつなぎ、繰り返し使える制作の流れを組み立てる。
-- **Marketing Studio** テンプレートや商品素材から広告用の画像・動画を作る。
-- **API・CLI・MCP** 同じ生成ジョブを、コード、ターミナル、エージェントから実行する。
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="https://www.orchestor.io/media/changelog/magi-2.mp4"><img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/magi-2.jpg" width="260" alt="Orchestor の MAGI-2 で生成した、腕に鳥がとまる人物の動画"></a><br><b>音声付きの動画</b><br><sub>MAGI-2・開始と終了のフレーム指定</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://www.orchestor.io/media/changelog/seedance-2-5.mp4"><img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/seedance-2-5.jpg" width="260" alt="Orchestor の Seedance 2.5 で生成した、雲の上の山頂に立つ人物の動画"></a><br><b>文章や画像から動画</b><br><sub>Seedance 2.5</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://www.orchestor.io/media/changelog/nano-banana-2-1.mp4"><img src="https://raw.githubusercontent.com/orchestor-inc/.github/main/profile/assets/nano-banana-2-1.jpg" width="260" alt="Orchestor の Nano Banana 2.1 で生成した、紙細工の山と木の人形"></a><br><b>画像の生成と編集</b><br><sub>Nano Banana 2.1</sub></td>
+</tr>
+</table>
+
+<p align="center"><sub>クリックすると動画を再生します。新しいモデルは<a href="https://www.orchestor.io/changelog">変更履歴</a>で案内しています。</sub></p>
+
+## Orchestor の特長
+
+- **多くのモデルを 1 つの API で。** 画像・動画・音声のモデルを、同じ認証、同じ非同期ジョブ、同じ結果 URL で扱えます。
+- **どこからでも同じ生成を実行。** Web アプリで始め、REST API や `orc` で自動化し、MCP とスキルで AI エージェントに任せられます。
+- **AI エージェント向けに設計。** ホスト型の MCP サーバー、インストールできるスキル、`llms.txt`、OpenAPI 仕様を公開しています。Claude Code、Codex、Cursor から追加の実装なしで生成できます。
+- **クレジットで支払い。** 毎月のクレジットをモデルをまたいで使えます。詳しくは[料金](https://www.orchestor.io/pricing)をご覧ください。
+
+## 使い方
+
+| | 向いている用途 | 始め方 |
+| :--- | :--- | :--- |
+| **Web アプリ** | ブラウザで画像・動画・ナレーションを作る。Canvas で制作の流れを組む | [orchestor.io](https://www.orchestor.io) |
+| **REST API** | 自社の製品に生成を組み込む（`https://api.orchestor.io/v1`） | [API ドキュメント](https://www.orchestor.io/docs/api-overview) |
+| **CLI** | ターミナル、スクリプト、CI から生成する | `curl -fsSL https://orchestor.io/install \| sh` |
+| **MCP サーバー** | Claude Code、Codex、Cursor、ChatGPT などの MCP クライアント | `https://mcp.orchestor.io/mcp` |
+| **エージェントスキル** | コーディングエージェントに生成と編集の手順を教える | `npx skills add orchestor-inc/skills` |
 
 ## クイックスタート
 
-ホスト型の MCP サーバーにエージェントを接続します。Claude Code の場合:
+### AI エージェントに 1 つのプロンプトを渡す
 
-```sh
+Claude Code、Codex、Cursor に次の文を貼り付けます。
+
+```text
+`npx skills@latest add orchestor-inc/skills` で Orchestor のスキルを入れ、
+https://mcp.orchestor.io/mcp の Orchestor MCP サーバーに接続してサインインしてください。
+そのあと白い背景に赤い立方体の画像を生成し、ジョブが終わったら URL を教えてください。
+```
+
+Claude Code では MCP サーバーを直接追加することもできます。
+
+```bash
 claude mcp add --transport http orchestor https://mcp.orchestor.io/mcp
 ```
 
-`/mcp` を開いて Orchestor にログインし、ワークスペースを選びます。あとは頼むだけです。
+### API を呼び出す
 
-> 使える画像モデルを一覧して、白い背景の赤い立方体を生成して。ジョブが終わったら URL を教えて。
-
-Codex、Cursor、OpenCode などの設定は [MCP のセットアップ](https://www.orchestor.io/docs/mcp)を参照してください。
-
-ターミナルから使う場合は CLI をインストールします。
-
-```sh
-curl -fsSL https://orchestor.io/install | sh
-orc auth login
-orc creative image generate --model gpt-image-2 --prompt "白い背景の赤い立方体" --wait
+```bash
+curl --request POST https://api.orchestor.io/v1/image-router/generate \
+  --header "Authorization: Bearer $ORCHESTOR_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{"model":"gpt-image-2","prompt":"白い背景に置かれた赤い立方体","mode":"async"}'
 ```
 
-## リポジトリ
+応答に含まれる `status_url` と `result_url` で、ジョブの状態と結果を取得します。[API クイックスタート →](https://www.orchestor.io/docs/quickstart)
+
+### CLI を使う
+
+```bash
+curl -fsSL https://orchestor.io/install | sh
+orc auth login
+orc creative image generate --model gpt-image-2 --prompt "白い背景に置かれた赤い立方体" --wait
+```
+
+## オープンソース
 
 | リポジトリ | 内容 |
 | :--- | :--- |
-| [**cli**](https://github.com/orchestor-inc/cli) | Orchestor CLI の `orc`。リリース、インストールスクリプト、Issue トラッカー。 |
-| [**skills**](https://github.com/orchestor-inc/skills) | Orchestor 用のエージェントスキル。`npx skills` でインストールできます。 |
-| [**orchestor-plugin**](https://github.com/orchestor-inc/orchestor-plugin) | スキルと MCP 接続を 1 つにまとめた、Claude Code などのコーディングエージェント向けプラグイン。 |
+| [**cli**](https://github.com/orchestor-inc/cli) | Orchestor CLI `orc` のリリース、インストールスクリプト、Issue |
+| [**skills**](https://github.com/orchestor-inc/skills) | 画像・動画・音声を生成するエージェントスキル。`npx skills` で入れられます |
+| [**orchestor-plugin**](https://github.com/orchestor-inc/orchestor-plugin) | スキルと MCP 接続を 1 つにまとめた、Claude Code などのコーディングエージェント向けプラグイン |
 
-## コミュニティ
+## リソース
 
-[CLI の不具合を報告](https://github.com/orchestor-inc/cli/issues) · [スキルを提案](https://github.com/orchestor-inc/skills/pulls) · [お問い合わせ](https://www.orchestor.io/contact) · [セキュリティ](https://github.com/orchestor-inc/cli/blob/main/SECURITY.md)
+- **ドキュメント:** [orchestor.io/docs](https://www.orchestor.io/docs/ja) · [English](https://www.orchestor.io/docs/en)
+- **API リファレンス:** [API の概要](https://www.orchestor.io/docs/api-overview) · [OpenAPI 仕様](https://www.orchestor.io/openapi/spec3.json)
+- **AI エージェント向け:** [llms.txt](https://www.orchestor.io/llms.txt) · [MCP の設定](https://www.orchestor.io/docs/en/agent-setup)
+- **変更履歴:** [orchestor.io/changelog](https://www.orchestor.io/changelog)
+- **サポート:** [CLI の不具合を報告](https://github.com/orchestor-inc/cli/issues) · [お問い合わせ](https://www.orchestor.io/contact) · [セキュリティ](https://github.com/orchestor-inc/cli/blob/main/SECURITY.md)
+
+---
+
+<div align="center">
+<sub><a href="https://www.orchestor.io">Orchestor</a> — AI で画像・動画・音声を生成。<a href="https://github.com/orchestor-inc/.github/blob/main/profile/README.md">Read in English</a></sub>
+</div>
